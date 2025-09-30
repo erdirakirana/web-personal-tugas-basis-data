@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Blog - Mata Kuliah Basis Data</title>
+  <style>
+    :root{
+      --accent1:#3b82f6;
+      --accent2:#60a5fa;
+      --muted:#9aa8b2;
+    }
+  
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, Segoe UI, Roboto, 'Helvetica Neue', Arial;
+  background: linear-gradient(180deg, #0d1b3d 0%, #1e3a8a 100%);
+  color: #e6f0f2;
+  line-height: 1.6;
+}
+
+header {
+  padding: 20px;
+  text-align: center;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: #fff;
+  border-radius: 0 0 16px 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+nav {
+  margin: 24px auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+nav button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(135deg, var(--accent1), var(--accent2));
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+nav button:hover {
+  opacity: 0.85;
+}
+
+.content {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+  display: none;
+}
+
+.content.active {
+  display: block;
+}
+
+aside {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background: rgba(46, 20, 20, 0.918);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact a {
+  padding: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(135deg, var(--accent2), var(--accent1));
+  font-weight: 600;
+  text-align: center;
+}
+
+footer {
+  margin-top: 28px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mata Kuliah: Basis Data</h1>
+  </header>
+
+  <!-- Menu Navigasi -->
+  <nav>
+    <button onclick="showContent('post1')">Post 1</button>
+    <button onclick="showContent('post2')">Post 2</button>
+    <button onclick="showContent('post3')">Post 3</button>
+    <button onclick="showContent('post4')">Post 4</button>
+
+  </nav>
+
+  <!-- Konten Post -->
+  <section id="post1" class="content">
+    <h2>Post 1 — Apa yang saya harapkan dari MK Basis Data</h2>
+    <p>Saya mengharapkan agar setelah mengikuti mata kuliah ini mahasiswa dapat:</p>
+    <ul>
+      <li>Memahami konsep dasar basis data (entitas, relasi, atribut) dan arsitektur DBMS.</li>
+      <li>Mampu merancang data secara konseptual (ER diagram) dan mengubahnya menjadi model logis serta fisik.</li>
+      <li>Menguasai SQL untuk manipulasi dan kueri data.</li>
+      <li>Memahami normalisasi untuk menghindari anomali data.</li>
+      <li>Memahami konsep transaksi, konsistensi, locking, dan recovery.</li>
+      <li>Mengimplementasikan basis data sederhana dengan DBMS populer.</li>
+    </ul>
+  </section>
+
+  <section id="post2" class="content">
+    <h2>Post 2 — Apa itu Basis Data</h2>
+    <p>Basis data (database) adalah kumpulan data yang terorganisir, tersimpan secara sistematis, dan dapat diakses serta dikelola oleh pengguna atau aplikasi. Biasanya dikendalikan oleh Sistem Manajemen Basis Data (DBMS).</p>
+    <p><em>Fungsi utama:</em> menyimpan data terstruktur, memfasilitasi query, menjaga integritas, dan mendukung transaksi.</p>
+  </section>
+
+  <section id="post3" class="content">
+    <h2>Post 3 — Apa itu Conceptual DB (Model Konseptual)</h2>
+    <p>Model konseptual adalah representasi tingkat tinggi dari struktur data yang menekankan entitas utama, atribut, dan relasi tanpa detail teknis implementasi. Contohnya: ER diagram yang menunjukkan entity, atribut, dan relasi.</p>
+    <p>Tujuan: menangkap kebutuhan informasi dari sudut pandang bisnis atau domain sebelum perancangan logis/fisik.</p>
+  </section>
+
+  <section id="post4" class="content">
+    <h2>Post 4 — Apa itu Physical Model (Model Fisik)</h2>
+    <p>Model fisik adalah implementasi dari model logis ke dalam struktur spesifik DBMS. Mencakup tabel, kolom, tipe data, indeks, constraints, partisi, serta strategi penyimpanan dan optimasi performa.</p>
+    <p><em>Aspek teknis:</em> pemilihan tipe data, indeks, optimasi query, storage, backup, dan keamanan akses.</p>
+  </section>
+
+  <!-- Kontak -->
+  <aside id="kontak">
+    <h3>Kontak & Sosial</h3>
+    <div class="contact">
+      <a href="https://www.instagram.com/nndaa652?igsh=aXd1ejUxaW5ldTZr" target="_blank">Instagram: @nndaa652</a>
+      <a href="https://wa.me/6285782524797" target="_blank">WhatsApp: +62 857-8252-4797</a>
+      <a href="mailto: if24.erdirakirana@mhs.ubpkarawang.ac.id">Email: if24.erdirakirana@mhs.ubpkarawang.ac.id</a>
+      <a href="https://www.ubpkarawang.ac.id" target="_blank">UBP Karawang</a>
+    </div>
+  </aside>
+
+  <footer>
+   
+  </footer>
+
+  <script>
+    function showContent(id){
+      document.querySelectorAll('.content').forEach(c=>c.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      window.scrollTo({top: document.getElementById(id).offsetTop - 60, behavior:'smooth'});
+    }
+  </script>
+</body>
+</html>
